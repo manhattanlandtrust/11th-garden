@@ -108,22 +108,19 @@ import rego.v1
 #   The garden is keeping its side of the GreenThumb agreement this season only
 #   if all of these are true:
 #
-#   (a) the number of free community events it hosted this season is at least 2,
-#   unless the GreenThumb agreement is not in effect;
+#   (a) the number of free community events it hosted this season is at least 2;
 #
 #   (b) the number of GreenThumb-sponsored events it sent someone to this year
-#   is at least 1, unless the GreenThumb agreement is not in effect;
+#   is at least 1;
 #
-#   (c) GreenThumb’s sign is on the fence, unless the GreenThumb agreement is
-#   not in effect;
+#   (c) GreenThumb’s sign is on the fence;
 #
-#   (d) plots and membership go first come, first served, by a waiting list,
-#   unless the GreenThumb agreement is not in effect;
+#   (d) plots and membership go first come, first served, by a waiting list;
 #
 #   (e) at least one of these is true:
 #         (i) the hours it is open on Saturday and Sunday is at least 5 hours;
-#         (ii) it made its best efforts to open five weekend hours;
-#       unless the GreenThumb agreement is not in effect.
+#         (ii) it made its best efforts to open five weekend hours.
+#   None of this is asked when the GreenThumb agreement is not in effect.
 # entrypoint: true
 # custom:
 #   kind: permission

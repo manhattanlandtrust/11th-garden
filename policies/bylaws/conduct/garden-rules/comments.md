@@ -545,10 +545,10 @@ and for seeing that every garden rule is kept.
 
 A member is keeping up this month only if all of these are true:
 
-- (a) the open hours they have scheduled this month is at least 2 hours,
-      unless it is the off-season;
-- (b) the hours of work they have done this month is at least 2 hours,
-      unless it is the off-season.
+- (a) the open hours they have scheduled this month is at least 2 hours;
+- (b) the hours of work they have done this month is at least 2 hours.
+
+None of this is asked when it is the off-season.
 
 ### Purpose
 
