@@ -1,7 +1,10 @@
 {
-  "roots": ["fairgarden"],
+  "roots": [
+    "fairgarden",
+    "handbook/11th.garden"
+  ],
   "metadata": {
-    "organization": "FairGarden",
-    "source": "https://github.com/fairgarden/core/tree/main/policies"
+    "organization": "11th Street Community Garden",
+    "source": "https://github.com/manhattanlandtrust/11th-garden/tree/main/policies"
   }
 }

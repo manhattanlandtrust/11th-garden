@@ -16,6 +16,10 @@ rules:
     unresolved-import:
       except-imports:
         - "data.org.fairgarden.**"
+        # The garden's own policies, which its tests import. Regal reads the
+        # dot in `handbook["11th.garden"]` as two names, so it never finds
+        # the package it is.
+        - "data.handbook.11th.garden.**"
     # The same; the documents, which a module's own policies read whichever
     # organization's they are, and which are not here where procedure keeps
     # them in its database; what Regal's own rules read, in .regal/rules/; and
