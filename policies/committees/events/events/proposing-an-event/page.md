@@ -22,9 +22,9 @@
    - Goes by [P\&P § 8.1: An event the garden
      can hold](../an-event-proposal/page.md)
 2. The Events Committee decides
-   - Goes by [Bylaws § 7.1: Holding an
-     event](../../../../bylaws/conduct/garden-rules/page.md); otherwise:
-     Say why, and what would change it.
+   - Goes by [Bylaws § 7.1(15): Holding an
+     event](../../../../bylaws/conduct/garden-rules/holding-an-event/page.md);
+     otherwise: Say why, and what would change it.
 3. The Events Committee assigns a garden volunteer to supervise it,
    if no member is involved
 4. Whoever proposes it gets a sound permit from the city once it is approved,

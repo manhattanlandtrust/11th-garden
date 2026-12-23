@@ -5,62 +5,6 @@
 > Only the words in [page.md](./page.md) are binding,
 > and where these comments say otherwise, page.md governs.
 
-## Open hours under the GreenThumb agreement
-
-### How it is read
-
-The garden is open enough to the public only if all of these are true:
-
-- (a) the hours it is open to the public this week is at least 20 hours,
-      unless at least one of these is true:
-  - (i) it is from November to March;
-  - (ii) the GreenThumb agreement is not in effect;
-- (b) a sign on the fence gives the group’s name, a contact,
-      that it is open to new members, and its open hours,
-      unless the GreenThumb agreement is not in effect.
-
-### Purpose
-
-A garden GreenThumb supports is the public’s, much of the week.
-
-### Goes by
-
-- [MEMORANDUM OF AGREEMENT, 1. Term: The GreenThumb agreement in
-  effect](../term/page.md), for whether the GreenThumb agreement is in effect
-
-### Notes
-
-The garden’s posted open hours, Tuesday and Thursday from 5:30 to 8 pm
-and Sunday from 12 to 6 pm, come to 11 hours a week (The open hours):
-short of the 20 the agreement asks while it is in effect.
-
-### Examples
-
-- **Twenty hours a week in July, the sign up**: It is from April 1 to October
-  31, the hours it is open to the public this week is 20 hours,
-  a sign on the fence gives the group’s name, a contact,
-  that it is open to new members, and its open hours,
-  and the GreenThumb agreement is in effect. The answer is yes.
-- **Closed in January**: It is from November to March,
-  the hours it is open to the public this week is 0 hours,
-  a sign on the fence gives the group’s name, a contact,
-  that it is open to new members, and its open hours,
-  and the GreenThumb agreement is in effect. The answer is yes.
-- **Open Tuesday, Thursday and Sunday: 11 hours**:
-  It is from April 1 to October 31, the hours it is open to the public this week
-  is 11 hours, a sign on the fence gives the group’s name, a contact,
-  that it is open to new members, and its open hours,
-  and the GreenThumb agreement is in effect. The answer is no, because of (a).
-- **The sign blew down**: It is from April 1 to October 31,
-  the hours it is open to the public this week is 20 hours,
-  there is no such sign on the fence, and the GreenThumb agreement is in effect.
-  The answer is no, because of (b).
-- **Eleven hours a week, with no agreement in effect**:
-  It is from April 1 to October 31, the hours it is open to the public this week
-  is 11 hours, a sign on the fence gives the group’s name, a contact,
-  that it is open to new members, and its open hours,
-  and the GreenThumb agreement is not in effect. The answer is yes.
-
 ## Keeping the GreenThumb agreement
 
 ### How it is read
@@ -151,33 +95,3 @@ it can only end the agreement.
   first served, by a waiting list, the hours it is open on Saturday
   and Sunday is 6 hours, it made no effort to open on weekends,
   and the GreenThumb agreement is not in effect. The answer is yes.
-
-## GreenThumb workshops
-
-### How it is read
-
-Parks may host a GreenThumb workshop at the garden only
-if all of these are true:
-
-- (a) the garden agreed in advance;
-- (b) the GreenThumb agreement is in effect.
-
-### Purpose
-
-GreenThumb can teach at the garden, when the garden agrees.
-
-### Goes by
-
-- [MEMORANDUM OF AGREEMENT, 1. Term: The GreenThumb agreement in
-  effect](../term/page.md), for whether the GreenThumb agreement is in effect
-
-### Examples
-
-- **A composting workshop the garden agreed to**:
-  The garden agreed in advance and the GreenThumb agreement is in effect.
-  The answer is yes.
-- **Arranged without asking the garden**: The garden has not agreed
-  and the GreenThumb agreement is in effect. The answer is no, because of (a).
-- **A workshop since the agreement expired**: The garden agreed in advance
-  and the GreenThumb agreement is not in effect. The answer is no,
-  because of (b).

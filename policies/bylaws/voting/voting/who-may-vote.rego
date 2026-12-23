@@ -27,8 +27,12 @@
 #         negative: "they are not at the meeting"
 #       - id: "through-representative"
 #         type: "yes-no"
-#         label: "they vote by proxy or absentee ballot"
+#         label: "they vote by proxy"
 #         negative: "they vote themselves"
+#       - id: "by-absentee-ballot"
+#         type: "yes-no"
+#         label: "they vote by absentee ballot"
+#         negative: "they do not vote by absentee ballot"
 #       - id: "bylaws-amendment"
 #         type: "yes-no"
 #         label: "the vote is on an amendment to the by-laws"
@@ -37,14 +41,23 @@
 #       - id: "full-member"
 #         condition: {match: "all", tests: [{fact: "voting-member", is: true}]}
 #         reason: "Only full members vote, unless the members agree otherwise."
+#       - id: "no-proxy"
+#         condition:
+#           match: "all"
+#           tests: [{fact: "through-representative", is: false}]
+#         reason: "No proxy votes are accepted."
 #       - id: "in-person"
 #         condition:
 #           match: "all"
 #           tests:
 #             - {fact: "present", is: true}
-#             - {fact: "through-representative", is: false}
-#         unless: {match: "all", tests: [{fact: "bylaws-amendment", is: true}]}
-#         reason: "No absentee or proxy votes are accepted,
+#             - {fact: "by-absentee-ballot", is: false}
+#         unless:
+#           match: "all"
+#           tests:
+#             - {fact: "bylaws-amendment", is: true}
+#             - {fact: "by-absentee-ballot", is: true}
+#         reason: "No absentee votes are accepted,
 #           but on an amendment to the by-laws, those unable to attend vote by
 #           absentee ballot."
 #     standard: "membership.fairgarden.org/policies/voting"
@@ -59,10 +72,14 @@ import rego.v1
 #
 #   (a) they are a full member, or the members agreed they may vote;
 #
-#   (b) all of these are true:
+#   (b) they vote themselves;
+#
+#   (c) all of these are true:
 #         (i) they are at the meeting;
-#         (ii) they vote themselves;
-#       unless the vote is on an amendment to the by-laws.
+#         (ii) they do not vote by absentee ballot;
+#       unless all of these are true:
+#         (i) the vote is on an amendment to the by-laws;
+#         (ii) they vote by absentee ballot.
 # entrypoint: true
 # custom:
 #   kind: permission
@@ -71,6 +88,7 @@ import rego.v1
 #     - "voting-member"
 #     - "present"
 #     - "through-representative"
+#     - "by-absentee-ballot"
 #     - "bylaws-amendment"
 #   standard: "membership.fairgarden.org/policies/voting"
 decision := {"allow": allow, "reasons": reasons, "missing": missing}
@@ -81,8 +99,8 @@ decision := {"allow": allow, "reasons": reasons, "missing": missing}
 # voting-member: whether they are a full member, or the members agreed they may
 # vote; true or false
 # present: whether they are at the meeting; true or false
-# through-representative: whether they vote by proxy or absentee ballot;
-# true or false
+# through-representative: whether they vote by proxy; true or false
+# by-absentee-ballot: whether they vote by absentee ballot; true or false
 # bylaws-amendment: whether the vote is on an amendment to the by-laws;
 # true or false
 told_fact("voting-member") := input.facts["voting-member"] if is_boolean(input.facts["voting-member"])
@@ -93,10 +111,12 @@ told_fact("through-representative") := input.facts["through-representative"] if 
 	is_boolean(input.facts["through-representative"])
 }
 
+told_fact("by-absentee-ballot") := input.facts["by-absentee-ballot"] if is_boolean(input.facts["by-absentee-ballot"])
+
 told_fact("bylaws-amendment") := input.facts["bylaws-amendment"] if is_boolean(input.facts["bylaws-amendment"])
 
 fact_pairs contains [id, value] if {
-	some id in ["voting-member", "present", "through-representative", "bylaws-amendment"]
+	some id in ["voting-member", "present", "through-representative", "by-absentee-ballot", "bylaws-amendment"]
 	value := told_fact(id)
 }
 
@@ -106,7 +126,10 @@ told := object.keys(facts)
 
 # Facts it was not told, or not in a form it can use.
 # With any of them, the answer is no.
-missing := [id | some id in ["voting-member", "present", "through-representative", "bylaws-amendment"]; not id in told]
+missing := [id |
+	some id in ["voting-member", "present", "through-representative", "by-absentee-ballot", "bylaws-amendment"]
+	not id in told
+]
 
 default allow := false
 
@@ -119,17 +142,25 @@ allow if {
 # (a) they are a full member, or the members agreed they may vote
 met contains "full-member" if facts["voting-member"] == true
 
-# (b) all of these are true:
+# (b) they vote themselves
+met contains "no-proxy" if facts["through-representative"] == false
+
+# (c) all of these are true:
 #       (i) they are at the meeting;
-#       (ii) they vote themselves;
-#     unless the vote is on an amendment to the by-laws
+#       (ii) they do not vote by absentee ballot;
+#     unless all of these are true:
+#       (i) the vote is on an amendment to the by-laws;
+#       (ii) they vote by absentee ballot
 met contains "in-person" if {
 	facts.present == true
-	facts["through-representative"] == false
+	facts["by-absentee-ballot"] == false
 }
 
-# When (b) is not asked.
-waived contains "in-person" if facts["bylaws-amendment"] == true
+# When (c) is not asked.
+waived contains "in-person" if {
+	facts["bylaws-amendment"] == true
+	facts["by-absentee-ballot"] == true
+}
 
 # Once every fact is known, each requirement with a reason that is neither met
 # nor waived stands in the way.
@@ -149,7 +180,8 @@ reasons[id] := reason_words[id] if some id in failing
 #   reason_words:
 #     "full-member": "Only full members vote, unless the members
 #       agree otherwise."
-#     "in-person": "No absentee or proxy votes are accepted,
+#     "no-proxy": "No proxy votes are accepted."
+#     "in-person": "No absentee votes are accepted,
 #       but on an amendment to the by-laws, those unable to attend vote by
 #       absentee ballot."
 reason_words := said.custom.reason_words if said := rego.metadata.rule()

@@ -37,10 +37,13 @@ The full members decide, by a majority, in person.
 A member may vote only if all of these are true:
 
 - (a) they are a full member, or the members agreed they may vote;
-- (b) all of these are true:
+- (b) they vote themselves;
+- (c) all of these are true:
   - (i) they are at the meeting;
-    - (ii) they vote themselves;
-  - unless the vote is on an amendment to the by-laws.
+    - (ii) they do not vote by absentee ballot;
+  - unless all of these are true:
+    - (i) the vote is on an amendment to the by-laws;
+    - (ii) they vote by absentee ballot.
 
 ### Purpose
 
@@ -50,15 +53,26 @@ The full members decide, each for themselves, at the meeting.
 
 - **A full member at the October meeting**: They are a full member,
   or the members agreed they may vote, they are at the meeting,
-  they vote themselves, and the vote is on anything else. The answer is yes.
+  they vote themselves, they do not vote by absentee ballot,
+  and the vote is on anything else. The answer is yes.
 - **A key member**: They are not a full member, and the members did not agree
   they may vote, they are at the meeting, they vote themselves,
-  and the vote is on anything else. The answer is no, because of (a).
+  they do not vote by absentee ballot, and the vote is on anything else.
+  The answer is no, because of (a).
 - **An absentee ballot on an amendment**: They are a full member,
   or the members agreed they may vote, they are not at the meeting,
-  they vote by proxy or absentee ballot, and the vote is on an amendment to the
-  by-laws. The answer is yes.
+  they vote themselves, they vote by absentee ballot,
+  and the vote is on an amendment to the by-laws. The answer is yes.
+- **An absentee ballot on the budget**: They are a full member,
+  or the members agreed they may vote, they are not at the meeting,
+  they vote themselves, they vote by absentee ballot,
+  and the vote is on anything else. The answer is no, because of (c).
 - **A proxy handed to a friend**: They are a full member,
   or the members agreed they may vote, they are not at the meeting,
-  they vote by proxy or absentee ballot, and the vote is on anything else.
-  The answer is no, because of (b).
+  they vote by proxy, they do not vote by absentee ballot,
+  and the vote is on anything else. The answer is no, because of (b), (c).
+- **A proxy on an amendment**: They are a full member,
+  or the members agreed they may vote, they are not at the meeting,
+  they vote by proxy, they do not vote by absentee ballot,
+  and the vote is on an amendment to the by-laws.
+  The answer is no, because of (b), (c).

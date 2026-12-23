@@ -11,10 +11,11 @@
    2 open hours signed up for in advance each month of the garden season,
    25 over the entire year; 2 volunteer hours a month, 15 over the entire year;
    4 of the 8 meetings; and contributing to the committee they joined
-   - Goes by [Bylaws § 7.1: A member’s share of
-     the work](../../../../bylaws/conduct/garden-rules/page.md)
-   - Goes by [Bylaws § 7.1: This
-     month’s hours](../../../../bylaws/conduct/garden-rules/page.md)
+   - Goes by [Bylaws § 7.1(30): A member’s share of
+     the work](../../../../bylaws/conduct/garden-rules/a-members-share/page.md)
+   - Goes by [Bylaws § 7.1(28): This
+     month’s
+     hours](../../../../bylaws/conduct/garden-rules/this-months-hours/page.md)
 3. The Membership Committee holds the full membership orientation\
    Growing things in the garden: the potting table and storing tools;
    full sun, partial sun, partial shade and full shade (measure how many hours
@@ -39,12 +40,12 @@
    the Treasurer, the committee heads, and the Executive Body;
    nominations in September, and elections in October.
 4. The members vote on them, by a simple majority
-   - Goes by [Bylaws § 8.1: From Sapling to
-     Tree](../../../../bylaws/appendix-i/the-new-membership-process/page.md);
+   - Goes by [Bylaws § 8.1: From Sapling
+     to Tree](../../../../bylaws/appendix-i/the-new-membership-process/becoming-a-full-member/page.md);
      otherwise: Tell them what is still to do.
-   - Goes by [Bylaws § 3.1: Room for another full
-     member](../../../../bylaws/membership/membership/page.md); otherwise:
-     Wait for a place.
+   - Goes by [Bylaws § 3.1: Room for another
+     full member](../../../../bylaws/membership/membership/room-for-a-full-member/page.md);
+     otherwise: Wait for a place.
 
 ---
 
