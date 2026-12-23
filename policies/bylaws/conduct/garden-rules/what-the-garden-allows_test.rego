@@ -19,20 +19,15 @@ import rego.v1
 #   example:
 #     id: "reading"
 #     title: "Reading on a bench"
-#     facts:
-#       litter: false
-#       stealing: false
-#       alcohol: false
-#       loud: false
-#       respectful: true
+#     facts: {clean: true, honest: true, sober: true, quiet: true, kind: true}
 #     expect: {allow: true}
 test_reading if {
 	answer := policy.decision with input as {"facts": {
-		"litter": false,
-		"stealing": false,
-		"alcohol": false,
-		"loud": false,
-		"respectful": true,
+		"clean": true,
+		"honest": true,
+		"sober": true,
+		"quiet": true,
+		"kind": true,
 	}}
 	answer.allow == true
 }
@@ -49,24 +44,19 @@ test_reading if {
 #   example:
 #     id: "cups"
 #     title: "Cups left on the benches"
-#     facts:
-#       litter: true
-#       stealing: false
-#       alcohol: false
-#       loud: false
-#       respectful: true
-#     expect: {allow: false, because: ["no-litter"]}
+#     facts: {clean: false, honest: true, sober: true, quiet: true, kind: true}
+#     expect: {allow: false, because: ["clean"]}
 test_cups if {
 	answer := policy.decision with input as {"facts": {
-		"litter": true,
-		"stealing": false,
-		"alcohol": false,
-		"loud": false,
-		"respectful": true,
+		"clean": false,
+		"honest": true,
+		"sober": true,
+		"quiet": true,
+		"kind": true,
 	}}
 	answer.allow == false
 	answer.missing == []
-	object.keys(answer.reasons) == {"no-litter"}
+	object.keys(answer.reasons) == {"clean"}
 }
 
 # Example: Cutting flowers from someone else’s plot
@@ -81,24 +71,19 @@ test_cups if {
 #   example:
 #     id: "flowers"
 #     title: "Cutting flowers from someone else’s plot"
-#     facts:
-#       litter: false
-#       stealing: true
-#       alcohol: false
-#       loud: false
-#       respectful: true
-#     expect: {allow: false, because: ["no-stealing"]}
+#     facts: {clean: true, honest: false, sober: true, quiet: true, kind: true}
+#     expect: {allow: false, because: ["honest"]}
 test_flowers if {
 	answer := policy.decision with input as {"facts": {
-		"litter": false,
-		"stealing": true,
-		"alcohol": false,
-		"loud": false,
-		"respectful": true,
+		"clean": true,
+		"honest": false,
+		"sober": true,
+		"quiet": true,
+		"kind": true,
 	}}
 	answer.allow == false
 	answer.missing == []
-	object.keys(answer.reasons) == {"no-stealing"}
+	object.keys(answer.reasons) == {"honest"}
 }
 
 # Example: A bottle of wine at a picnic
@@ -113,24 +98,19 @@ test_flowers if {
 #   example:
 #     id: "wine"
 #     title: "A bottle of wine at a picnic"
-#     facts:
-#       litter: false
-#       stealing: false
-#       alcohol: true
-#       loud: false
-#       respectful: true
-#     expect: {allow: false, because: ["no-alcohol"]}
+#     facts: {clean: true, honest: true, sober: false, quiet: true, kind: true}
+#     expect: {allow: false, because: ["sober"]}
 test_wine if {
 	answer := policy.decision with input as {"facts": {
-		"litter": false,
-		"stealing": false,
-		"alcohol": true,
-		"loud": false,
-		"respectful": true,
+		"clean": true,
+		"honest": true,
+		"sober": false,
+		"quiet": true,
+		"kind": true,
 	}}
 	answer.allow == false
 	answer.missing == []
-	object.keys(answer.reasons) == {"no-alcohol"}
+	object.keys(answer.reasons) == {"sober"}
 }
 
 # Example: A speaker turned up
@@ -145,24 +125,19 @@ test_wine if {
 #   example:
 #     id: "speaker"
 #     title: "A speaker turned up"
-#     facts:
-#       litter: false
-#       stealing: false
-#       alcohol: false
-#       loud: true
-#       respectful: true
-#     expect: {allow: false, because: ["no-noise"]}
+#     facts: {clean: true, honest: true, sober: true, quiet: false, kind: true}
+#     expect: {allow: false, because: ["quiet"]}
 test_speaker if {
 	answer := policy.decision with input as {"facts": {
-		"litter": false,
-		"stealing": false,
-		"alcohol": false,
-		"loud": true,
-		"respectful": true,
+		"clean": true,
+		"honest": true,
+		"sober": true,
+		"quiet": false,
+		"kind": true,
 	}}
 	answer.allow == false
 	answer.missing == []
-	object.keys(answer.reasons) == {"no-noise"}
+	object.keys(answer.reasons) == {"quiet"}
 }
 
 # Example: Yelling at a neighbor
@@ -177,35 +152,30 @@ test_speaker if {
 #   example:
 #     id: "yelling"
 #     title: "Yelling at a neighbor"
-#     facts:
-#       litter: false
-#       stealing: false
-#       alcohol: false
-#       loud: false
-#       respectful: false
-#     expect: {allow: false, because: ["respect"]}
+#     facts: {clean: true, honest: true, sober: true, quiet: true, kind: false}
+#     expect: {allow: false, because: ["kind"]}
 test_yelling if {
 	answer := policy.decision with input as {"facts": {
-		"litter": false,
-		"stealing": false,
-		"alcohol": false,
-		"loud": false,
-		"respectful": false,
+		"clean": true,
+		"honest": true,
+		"sober": true,
+		"quiet": true,
+		"kind": false,
 	}}
 	answer.allow == false
 	answer.missing == []
-	object.keys(answer.reasons) == {"respect"}
+	object.keys(answer.reasons) == {"kind"}
 }
 
 # What it allows in "Reading on a bench", nothing these documents follow refuses
 # outright in the standard it answers.
 test_reading_nothing_beneath_refuses if {
 	answers := [answer | answer := standard.decision with input as {"facts": {
-		"litter": false,
-		"stealing": false,
-		"alcohol": false,
-		"loud": false,
-		"respectful": true,
+		"clean": true,
+		"honest": true,
+		"sober": true,
+		"quiet": true,
+		"kind": true,
 	}}]
 	every answer in answers {
 		not refused_beneath(answer)

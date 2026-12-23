@@ -28,6 +28,11 @@ it, and by three-quarters of those voting.
   the vote is at the meeting after the discussion, the number voting for it,
   absentee ballots among them is 12 (80%), and the number voting,
   absentee ballots among them is 15. The answer is yes.
+- **Twelve of sixteen, which is three-quarters**:
+  It was proposed, then discussed at the following meeting,
+  the vote is at the meeting after the discussion, the number voting for it,
+  absentee ballots among them is 12 (75%), and the number voting,
+  absentee ballots among them is 16. The answer is yes.
 - **Proposed and voted on the same night**: It was not proposed
   and discussed first, the vote is at the meeting after the discussion,
   the number voting for it, absentee ballots among them is 12 (80%),
@@ -42,3 +47,8 @@ it, and by three-quarters of those voting.
   the vote is at the meeting after the discussion, the number voting for it,
   absentee ballots among them is 10 (66.7%), and the number voting,
   absentee ballots among them is 15. The answer is no, because of (c).
+- **Eleven of fifteen, just short of it**: It was proposed,
+  then discussed at the following meeting, the vote is at the meeting after the
+  discussion, the number voting for it, absentee ballots among them is 11
+  (73.3%), and the number voting, absentee ballots among them is 15.
+  The answer is no, because of (c).

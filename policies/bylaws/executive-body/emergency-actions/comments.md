@@ -22,4 +22,4 @@ and the appeal against them.
 ### Set by
 
 - [11th Street Community Garden Grievance Procedure:
-  The next step](../../../executive/grievance-procedure/page.md)
+  The next step](../../../executive/grievance-procedure/the-next-step/page.md)

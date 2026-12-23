@@ -24,7 +24,7 @@
 #         type: "number"
 #         label: "the time between applying and the meeting"
 #         unit: "days"
-#       - id: "commitments-agreed"
+#       - id: "form-completed"
 #         type: "yes-no"
 #         label: "they agreed on the application to the meetings, the opening,
 #           and the rules"
@@ -42,12 +42,10 @@
 #             - fact: "days-before-meeting"
 #               compare: "at-least"
 #               to: {number: 14}
-#         reason: "Fill in the membership application at least two weeks before
+#         reason: "The membership application is in at least two weeks before
 #           the meeting."
 #       - id: "agreed"
-#         condition:
-#           match: "all"
-#           tests: [{fact: "commitments-agreed", is: true}]
+#         condition: {match: "all", tests: [{fact: "form-completed", is: true}]}
 #         reason: "The application asks them to agree that the monthly meetings
 #           and opening the garden are required,
 #           and that personal events are generally not allowed,
@@ -75,7 +73,7 @@ import rego.v1
 #   facts:
 #     - "came-to-a-meeting"
 #     - "days-before-meeting"
-#     - "commitments-agreed"
+#     - "form-completed"
 #   standard: "membership.fairgarden.org/policies/joining"
 decision := {"allow": allow, "reasons": reasons, "missing": missing}
 
@@ -85,16 +83,16 @@ decision := {"allow": allow, "reasons": reasons, "missing": missing}
 # came-to-a-meeting: whether they came to a monthly meeting; true or false
 # days-before-meeting: the time between applying and the meeting;
 # a number of days
-# commitments-agreed: whether they agreed on the application to the meetings,
+# form-completed: whether they agreed on the application to the meetings,
 # the opening, and the rules; true or false
 told_fact("came-to-a-meeting") := input.facts["came-to-a-meeting"] if is_boolean(input.facts["came-to-a-meeting"])
 
 told_fact("days-before-meeting") := input.facts["days-before-meeting"] if is_number(input.facts["days-before-meeting"])
 
-told_fact("commitments-agreed") := input.facts["commitments-agreed"] if is_boolean(input.facts["commitments-agreed"])
+told_fact("form-completed") := input.facts["form-completed"] if is_boolean(input.facts["form-completed"])
 
 fact_pairs contains [id, value] if {
-	some id in ["came-to-a-meeting", "days-before-meeting", "commitments-agreed"]
+	some id in ["came-to-a-meeting", "days-before-meeting", "form-completed"]
 	value := told_fact(id)
 }
 
@@ -104,7 +102,7 @@ told := object.keys(facts)
 
 # Facts it was not told, or not in a form it can use.
 # With any of them, the answer is no.
-missing := [id | some id in ["came-to-a-meeting", "days-before-meeting", "commitments-agreed"]; not id in told]
+missing := [id | some id in ["came-to-a-meeting", "days-before-meeting", "form-completed"]; not id in told]
 
 default allow := false
 
@@ -121,7 +119,7 @@ met contains "came" if facts["came-to-a-meeting"] == true
 met contains "in-time" if facts["days-before-meeting"] >= 14
 
 # (c) they agreed on the application to the meetings, the opening, and the rules
-met contains "agreed" if facts["commitments-agreed"] == true
+met contains "agreed" if facts["form-completed"] == true
 
 # Once every fact is known, each requirement with a reason that is neither met
 # nor waived stands in the way.
@@ -139,7 +137,7 @@ reasons[id] := reason_words[id] if some id in failing
 # custom:
 #   reason_words:
 #     came: "Come to a garden meeting first."
-#     "in-time": "Fill in the membership application at least two weeks before
+#     "in-time": "The membership application is in at least two weeks before
 #       the meeting."
 #     agreed: "The application asks them to agree that the monthly meetings
 #       and opening the garden are required, and

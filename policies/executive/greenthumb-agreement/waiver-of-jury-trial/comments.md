@@ -5,16 +5,14 @@
 > Only the words in [page.md](./page.md) are binding,
 > and where these comments say otherwise, page.md governs.
 
-## Disputes under the GreenThumb agreement
+## No jury trial under the GreenThumb agreement
 
 ### How it is read
 
-Neither party may have a jury trial in a dispute about the agreement.
-New York State law governs it, and claims by or against the City are heard in
-the federal or state courts in New York City.
+Neither party may have a jury trial in a dispute about the agreement;
+that holds after it ends, or is renewed.
 
 ### Text
 
-Neither party may have a jury trial in a dispute about the agreement.
-New York State law governs it, and claims by or against the City are heard in
-the federal or state courts in New York City.
+Neither party may have a jury trial in a dispute about the agreement;
+that holds after it ends, or is renewed.

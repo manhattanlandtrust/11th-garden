@@ -36,6 +36,35 @@ test_twelve_of_fifteen if {
 	answer.allow == true
 }
 
+# Example: Twelve of sixteen, which is three-quarters
+# It was proposed, then discussed at the following meeting,
+# the vote is at the meeting after the discussion, the number voting for it,
+# absentee ballots among them is 12 (75%), and the number voting,
+# absentee ballots among them is 16.
+# The answer should be yes.
+
+# METADATA
+# title: "Twelve of sixteen, which is three-quarters"
+# custom:
+#   example:
+#     id: "twelve-of-sixteen"
+#     title: "Twelve of sixteen, which is three-quarters"
+#     facts:
+#       "discussed-first": true
+#       "voted-at-subsequent-meeting": true
+#       "votes-for": 12
+#       "votes-cast": 16
+#     expect: {allow: true}
+test_twelve_of_sixteen if {
+	answer := policy.decision with input as {"facts": {
+		"discussed-first": true,
+		"voted-at-subsequent-meeting": true,
+		"votes-for": 12,
+		"votes-cast": 16,
+	}}
+	answer.allow == true
+}
+
 # Example: Proposed and voted on the same night
 # It was not proposed and discussed first, the vote is at the meeting after the
 # discussion, the number voting for it, absentee ballots among them is 12 (80%),
@@ -128,6 +157,37 @@ test_two_thirds if {
 	object.keys(answer.reasons) == {"three-quarters"}
 }
 
+# Example: Eleven of fifteen, just short of it
+# It was proposed, then discussed at the following meeting,
+# the vote is at the meeting after the discussion, the number voting for it,
+# absentee ballots among them is 11 (73.3%), and the number voting,
+# absentee ballots among them is 15.
+# The answer should be no, because of (c).
+
+# METADATA
+# title: "Eleven of fifteen, just short of it"
+# custom:
+#   example:
+#     id: "eleven-of-fifteen"
+#     title: "Eleven of fifteen, just short of it"
+#     facts:
+#       "discussed-first": true
+#       "voted-at-subsequent-meeting": true
+#       "votes-for": 11
+#       "votes-cast": 15
+#     expect: {allow: false, because: ["three-quarters"]}
+test_eleven_of_fifteen if {
+	answer := policy.decision with input as {"facts": {
+		"discussed-first": true,
+		"voted-at-subsequent-meeting": true,
+		"votes-for": 11,
+		"votes-cast": 15,
+	}}
+	answer.allow == false
+	answer.missing == []
+	object.keys(answer.reasons) == {"three-quarters"}
+}
+
 # What it allows in "Twelve of fifteen, absentee ballots among them",
 # nothing these documents follow refuses outright in the standard it answers.
 test_twelve_of_fifteen_nothing_beneath_refuses if {
@@ -136,6 +196,20 @@ test_twelve_of_fifteen_nothing_beneath_refuses if {
 		"voted-at-subsequent-meeting": true,
 		"votes-for": 12,
 		"votes-cast": 15,
+	}}]
+	every answer in answers {
+		not refused_beneath(answer)
+	}
+}
+
+# What it allows in "Twelve of sixteen, which is three-quarters",
+# nothing these documents follow refuses outright in the standard it answers.
+test_twelve_of_sixteen_nothing_beneath_refuses if {
+	answers := [answer | answer := standard.decision with input as {"facts": {
+		"discussed-first": true,
+		"voted-at-subsequent-meeting": true,
+		"votes-for": 12,
+		"votes-cast": 16,
 	}}]
 	every answer in answers {
 		not refused_beneath(answer)

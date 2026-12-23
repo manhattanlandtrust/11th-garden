@@ -12,7 +12,8 @@
 3. The Chair or the Grievance Coordinator takes the next step of the
    Grievance Procedure
    - Goes by [11th Street Community Garden Grievance Procedure:
-     The next step](../../../../executive/grievance-procedure/page.md)
+     The
+     next step](../../../../executive/grievance-procedure/the-next-step/page.md)
 
 ---
 

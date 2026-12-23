@@ -2,22 +2,16 @@
 
 <!-- section: {
   id: "our-mission",
-  policy: "within-the-mission",
-  also: ["abiding-by-the-rules-above", "taking-part-in-mlts-work"]
+  passages: [
+    "within-the-mission",
+    "abiding-by-the-rules-above",
+    "taking-part-in-mlts-work"
+  ]
 } -->
 
-The 11th Street Community Garden is a setting for members of a diverse community
-to meet, learn and grow together through the experience of gardening.
+[A place to meet, learn and grow](./within-the-mission/page.md)
 
-We shall abide by the following 11th Street Community Garden By-Laws,
-as well as all articles of the [Manhattan Land Trust Agreement for the use of
-land as a community garden](../../../../parents/manhattanlandtrust/org/policies/membership/license-agreement/page.md),
-as well as all city, state, and federal laws that might apply.
+[Keeping to the rules above the
+garden’s own](./abiding-by-the-rules-above/page.md)
 
-We will actively participate in efforts made by the Manhattan Land Trust to
-maintain, promote, and acquire open green spaces for public use under the
-articles of their mission.
-
----
-
-[Comments on Section 1.1, which are not binding](./comments.md)
+[Taking part in MLT’s work](./taking-part-in-mlts-work/page.md)

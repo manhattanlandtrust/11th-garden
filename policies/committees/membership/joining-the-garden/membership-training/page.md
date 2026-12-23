@@ -68,13 +68,14 @@
     and if they can’t make a meeting, they MUST let the garden know to be
     excused; volunteering 15 hours a year, 2 a month;
     open hours 25 a year, 2 a month; and serving on a committee
-    - Goes by [Bylaws § 7.1: A member’s share of
-      the work](../../../../bylaws/conduct/garden-rules/page.md)
+    - Goes by [Bylaws § 7.1(30): A member’s share of
+      the work](../../../../bylaws/conduct/garden-rules/a-members-share/page.md)
 12. The trainer explains noise issues with the neighbors and their complaints,
     the maximum volume on the radio, and the Closing Times,
     posted under the Member Rules
-    - Goes by [Bylaws § 7.1: The
-      garden’s hours](../../../../bylaws/conduct/garden-rules/page.md)
+    - Goes by [Bylaws § 7.1(24): The
+      garden’s
+      hours](../../../../bylaws/conduct/garden-rules/the-gardens-hours/page.md)
 13. The trainer goes through the Garden Rules and the Member Rules
 14. The trainer explains dealing with issues: asking a visitor to leave, alcohol,
     and smoking
@@ -105,8 +106,8 @@
     usually the agenda is set a week in advance
 24. The trainer demonstrates locking the gate properly,
     and each Sprout practices it
-    - Goes by [Bylaws § 7.1:
-      Locking up](../../../../bylaws/conduct/garden-rules/page.md)
+    - Goes by [Bylaws § 7.1(16):
+      Locking up](../../../../bylaws/conduct/garden-rules/locking-up/page.md)
 
 ---
 

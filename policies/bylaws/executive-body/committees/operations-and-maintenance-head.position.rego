@@ -5,6 +5,7 @@
 #     id: "operations-and-maintenance-head"
 #     title: "Head of the Operations and Maintenance Committee"
 #     duties: "Clears borrowing a tool."
+#     chosen: "elected"
 #     "on": ["committee:operations-and-maintenance", "executive"]
 #     setIn: "bylaws/executive-body/committees"
 package handbook["11th.garden"].positions["operations-and-maintenance-head"]
@@ -20,6 +21,7 @@ record := found if {
 id := record.id
 title := record.title
 duties := record.duties
+chosen := record.chosen
 on := record.on
 set_in := record.setIn
 
