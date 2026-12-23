@@ -14,7 +14,8 @@
   policies: [
     "becoming-a-sprout",
     "planting-in-community-areas",
-    "the-stages-of-membership"
+    "the-stages-of-membership",
+    "membership-application"
   ]
 } -->
 
@@ -34,3 +35,4 @@
 1. [P\&P § 9.1: Becoming a Sprout](./becoming-a-sprout/page.md)
 2. [P\&P § 9.2: Planting in community areas](./planting-in-community-areas/page.md)
 3. [P\&P § 9.3: The stages of membership](./the-stages-of-membership/page.md)
+4. [P\&P § 9.4: The membership application](./membership-application/page.md)

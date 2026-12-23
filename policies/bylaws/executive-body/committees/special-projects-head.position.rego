@@ -4,6 +4,7 @@
 #   position:
 #     id: "special-projects-head"
 #     title: "Head of the Special Projects Committee"
+#     chosen: "elected"
 #     "on": ["committee:special-projects", "executive"]
 #     setIn: "bylaws/executive-body/committees"
 package handbook["11th.garden"].positions["special-projects-head"]
@@ -18,5 +19,6 @@ record := found if {
 
 id := record.id
 title := record.title
+chosen := record.chosen
 on := record.on
 set_in := record.setIn

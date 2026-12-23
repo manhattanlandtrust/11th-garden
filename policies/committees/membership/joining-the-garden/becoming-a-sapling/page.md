@@ -8,15 +8,15 @@
 2. The Membership Committee puts their name on the agenda of the next
    general meeting
    - Goes by [Bylaws § 4.1: Adding to
-     the agenda](../../../../bylaws/meetings/general-meetings/page.md)
+     the agenda](../../../../bylaws/meetings/general-meetings/adding-to-the-agenda/page.md)
 3. The members vote on them, by a simple majority
-   - Goes by [Bylaws § 8.1: From Sprout to
-     Sapling](../../../../bylaws/appendix-i/the-new-membership-process/page.md);
+   - Goes by [Bylaws § 8.1: From Sprout
+     to Sapling](../../../../bylaws/appendix-i/the-new-membership-process/finishing-probation/page.md);
      otherwise: Tell them what is still to do.
 4. The Membership Committee gives them a key once their sponsorship period
    is over
    - Goes by [Bylaws § 3.3: Who holds
-     a key](../../../../bylaws/membership/new-members/page.md)
+     a key](../../../../bylaws/membership/new-members/who-holds-a-key/page.md)
 5. The Sapling goes through the New Member Checklist,
    which is only meant for Saplings voted into the garden\
    Adds the monthly meeting to their calendar (2nd Monday, 6:00 to 7:30 pm,

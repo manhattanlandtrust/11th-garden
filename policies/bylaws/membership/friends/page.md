@@ -1,24 +1,21 @@
 # Section 3.5: Friends
 
-<!-- section: {id: "friends", policy: "becoming-a-friend"} -->
+<!-- section: {
+  id: "friends",
+  passages: [
+    "becoming-a-friend",
+    "a-friends-rights",
+    "a-friends-donations",
+    "what-a-friend-does"
+  ]
+} -->
 
 Each Friend of the garden has the right to:
 
-- To be voted in by members at the monthly meeting
-- Access to the garden during posted hours.
-- Participate in garden meetings
-- Be acknowledged by the garden
-- Friends of the garden are not eligible to vote
+- [Becoming a Friend of the garden](./becoming-a-friend/page.md)
+- [A Friend’s rights](./a-friends-rights/page.md)
 
 Each Friend of the garden is responsible for:
 
-- Making donations. In-kind donations of materials or services are preferred.
-- Abiding by the [Manhattan Land Trust (MLT)
-  license agreement](../../../../parents/manhattanlandtrust/org/policies/membership/license-agreement/page.md)
-- Complying with the garden by-laws
-- Acting in a courteous manner
-- Keeping their contact information current
-
----
-
-[Comments on Section 3.5, which are not binding](./comments.md)
+- [A Friend’s donations](./a-friends-donations/page.md)
+- [What a Friend does](./what-a-friend-does/page.md)

@@ -2,39 +2,30 @@
 
 <!-- section: {
   id: "voting-members",
-  policy: "staying-a-full-member",
-  also: ["who-may-lead", "the-dues", "keeping-a-key"]
+  passages: [
+    "a-full-members-rights",
+    "what-every-member-does",
+    "the-dues",
+    "taking-part-in-the-garden",
+    "staying-a-full-member",
+    "sharing-open-hours",
+    "keeping-the-garden-safe",
+    "keeping-a-key",
+    "the-last-one-out"
+  ]
 } -->
 
 Each full member has the right to:
 
-- A key
-- Full voting rights
-- Eligible for committee membership and/or to serve as chair of a committee
-- Eligible for plot space
-- Eligible to serve as an officer
+- [A full member’s rights](./a-full-members-rights/page.md)
 
 Each full member is responsible for:
 
-- Abiding by the [MLT license agreement](../../../../parents/manhattanlandtrust/org/policies/membership/license-agreement/page.md)
-- Fulfill the mission statement
-- Complying with the garden by-laws
-- Acting in a courteous manner
-- Keeping their contact information current and renewing their membership
-- Paying dues [$75/annually, half off ($37.50) during the garden
-  off-season (October-March)]
-- Maintaining their assigned area or plot
-- To participate in garden activities
-- To serve on a committee [must join a committee within six months
-  or be reduced to Key Member]
-- Attend meetings [missing four meetings in a row
-  or more than 50% of meetings in a year will be reduced to a key member]
-- Sharing open hour duties (~4hr/month)
-- Maintaining the security and safety of the garden
-- Not to copy or distribute keys
-- Pay for lost keys
-- Lock up if you’re the last person out
-
----
-
-[Comments on Section 3.2, which are not binding](./comments.md)
+- [What every member does](./what-every-member-does/page.md)
+- [The dues](./the-dues/page.md)
+- [Taking part in the garden](./taking-part-in-the-garden/page.md)
+- [Committees and meetings](./staying-a-full-member/page.md)
+- [Sharing open hours](./sharing-open-hours/page.md)
+- [Keeping the garden safe](./keeping-the-garden-safe/page.md)
+- [Keeping a key](./keeping-a-key/page.md)
+- [The last one out](./the-last-one-out/page.md)

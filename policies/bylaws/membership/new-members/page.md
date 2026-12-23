@@ -2,42 +2,35 @@
 
 <!-- section: {
   id: "new-members",
-  policy: "who-holds-a-key",
-  also: ["being-in-the-garden"]
+  passages: [
+    "being-in-the-garden",
+    "deciding-without-a-full-member",
+    "in-meetings",
+    "becoming-a-full-member",
+    "no-vote-yet",
+    "who-holds-a-key",
+    "what-a-new-member-does",
+    "taking-part",
+    "a-new-members-dues",
+    "a-new-members-key"
+  ]
 } -->
 
 Each new member, a Sapling, has the right to:
 
-- Access to the garden during posted hours.
-- Access to the garden outside of posted hours by arrangement with a full
-  member sponsor
-- Make limited decisions in the absence of a full member
-- Full participation in the garden and/or committee meetings
-- Eligibility for full membership after one year,
-  to be voted in by the full membership. Membership is not automatic after
-  one year.
-- New members are not eligible to vote (unless agreed by members)
-- Keys may be issued to a new member after a sponsorship period.
+- [Being in the garden](./being-in-the-garden/page.md)
+- [Deciding without a full member](./deciding-without-a-full-member/page.md)
+- [In meetings](./in-meetings/page.md)
+- [Becoming a full member](./becoming-a-full-member/page.md)
+- [No vote yet](./no-vote-yet/page.md)
+- [Being given a key](./who-holds-a-key/page.md)
 - The new membership process is described in Appendix I at the end of
   this document.
 
 Each new member is responsible for:
 
-- Abiding by the [MLT license agreement](../../../../parents/manhattanlandtrust/org/policies/membership/license-agreement/page.md)
-- Fulfill the mission statement
-- Complying with the garden by-laws
-- Acting in a courteous manner
-- Maintaining the security and safety of the garden
-- Keeping their contact information current
-- Maintaining their assigned area, if any
-- To participate in garden activities
+- [What a new member does](./what-a-new-member-does/page.md)
+- [Taking part in the garden](./taking-part/page.md)
 - Attend meetings
-- Pay non-refundable full dues when they become probationary members.
-  When new members fill out their application, their probationary period begins,
-  but they have a one-month trial period before non-refundable dues are due.
-- [* If a new member has a key, then they have the same responsibilities as a
-  full member regarding that key. See section above.]
-
----
-
-[Comments on Section 3.3, which are not binding](./comments.md)
+- [A new member’s dues](./a-new-members-dues/page.md)
+- [A new member’s key](./a-new-members-key/page.md)

@@ -15,8 +15,12 @@ Someone takes a member’s place only after showing they mean it.
 
 - **Came in April, applied three weeks before May’s meeting**:
   They came to a monthly meeting, the time between applying
-  and the meeting is 14 days, and they agreed on the application to the
+  and the meeting is 21 days, and they agreed on the application to the
   meetings, the opening, and the rules. The answer is yes.
+- **Applied two weeks before May’s meeting**: They came to a monthly meeting,
+  the time between applying and the meeting is 14 days,
+  and they agreed on the application to the meetings, the opening,
+  and the rules. The answer is yes.
 - **Applied online, never came**: They have not come to a meeting,
   the time between applying and the meeting is 14 days,
   and they agreed on the application to the meetings, the opening,

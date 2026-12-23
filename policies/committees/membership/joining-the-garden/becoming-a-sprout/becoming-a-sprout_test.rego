@@ -8,7 +8,7 @@ import rego.v1
 
 # Example: Came in April, applied three weeks before May’s meeting
 # They came to a monthly meeting, the time between applying
-# and the meeting is 14 days, and they agreed on the application to the
+# and the meeting is 21 days, and they agreed on the application to the
 # meetings, the opening, and the rules.
 # The answer should be yes.
 
@@ -20,14 +20,40 @@ import rego.v1
 #     title: "Came in April, applied three weeks before May’s meeting"
 #     facts:
 #       "came-to-a-meeting": true
-#       "days-before-meeting": 14
-#       "commitments-agreed": true
+#       "days-before-meeting": 21
+#       "form-completed": true
 #     expect: {allow: true}
 test_applied_early if {
 	answer := policy.decision with input as {"facts": {
 		"came-to-a-meeting": true,
+		"days-before-meeting": 21,
+		"form-completed": true,
+	}}
+	answer.allow == true
+}
+
+# Example: Applied two weeks before May’s meeting
+# They came to a monthly meeting, the time between applying
+# and the meeting is 14 days, and they agreed on the application to the
+# meetings, the opening, and the rules.
+# The answer should be yes.
+
+# METADATA
+# title: "Applied two weeks before May’s meeting"
+# custom:
+#   example:
+#     id: "two-weeks-before"
+#     title: "Applied two weeks before May’s meeting"
+#     facts:
+#       "came-to-a-meeting": true
+#       "days-before-meeting": 14
+#       "form-completed": true
+#     expect: {allow: true}
+test_two_weeks_before if {
+	answer := policy.decision with input as {"facts": {
+		"came-to-a-meeting": true,
 		"days-before-meeting": 14,
-		"commitments-agreed": true,
+		"form-completed": true,
 	}}
 	answer.allow == true
 }
@@ -47,13 +73,13 @@ test_applied_early if {
 #     facts:
 #       "came-to-a-meeting": false
 #       "days-before-meeting": 14
-#       "commitments-agreed": true
+#       "form-completed": true
 #     expect: {allow: false, because: ["came"]}
 test_never_came if {
 	answer := policy.decision with input as {"facts": {
 		"came-to-a-meeting": false,
 		"days-before-meeting": 14,
-		"commitments-agreed": true,
+		"form-completed": true,
 	}}
 	answer.allow == false
 	answer.missing == []
@@ -75,13 +101,13 @@ test_never_came if {
 #     facts:
 #       "came-to-a-meeting": true
 #       "days-before-meeting": 1
-#       "commitments-agreed": true
+#       "form-completed": true
 #     expect: {allow: false, because: ["in-time"]}
 test_the_night_before if {
 	answer := policy.decision with input as {"facts": {
 		"came-to-a-meeting": true,
 		"days-before-meeting": 1,
-		"commitments-agreed": true,
+		"form-completed": true,
 	}}
 	answer.allow == false
 	answer.missing == []
@@ -102,13 +128,13 @@ test_the_night_before if {
 #     facts:
 #       "came-to-a-meeting": true
 #       "days-before-meeting": 14
-#       "commitments-agreed": false
+#       "form-completed": false
 #     expect: {allow: false, because: ["agreed"]}
 test_no_opening if {
 	answer := policy.decision with input as {"facts": {
 		"came-to-a-meeting": true,
 		"days-before-meeting": 14,
-		"commitments-agreed": false,
+		"form-completed": false,
 	}}
 	answer.allow == false
 	answer.missing == []
@@ -120,8 +146,21 @@ test_no_opening if {
 test_applied_early_nothing_beneath_refuses if {
 	answers := [answer | answer := standard.decision with input as {"facts": {
 		"came-to-a-meeting": true,
+		"days-before-meeting": 21,
+		"form-completed": true,
+	}}]
+	every answer in answers {
+		not refused_beneath(answer)
+	}
+}
+
+# What it allows in "Applied two weeks before May’s meeting",
+# nothing these documents follow refuses outright in the standard it answers.
+test_two_weeks_before_nothing_beneath_refuses if {
+	answers := [answer | answer := standard.decision with input as {"facts": {
+		"came-to-a-meeting": true,
 		"days-before-meeting": 14,
-		"commitments-agreed": true,
+		"form-completed": true,
 	}}]
 	every answer in answers {
 		not refused_beneath(answer)

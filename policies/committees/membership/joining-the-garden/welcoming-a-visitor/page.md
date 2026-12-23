@@ -9,29 +9,9 @@
 2. Whoever is opening hands them the contact form that hangs by the donation
    box, or the garden tablet: they can sign up at <https://11th.garden/contact>
    or by the QR code printed on the form, and anyone interested in becoming a
-   member fills in the online version, which includes the membership application\
-   The membership application asks their name, email,
-   phone and address (living near the garden is not a requirement of
-   membership); whether they are interested in becoming a member,
-   which requires a commitment to volunteer work and attendance at a monthly
-   meeting; whether someone referred them; whether they have been involved in a
-   garden before; what “community” means to them; why they want to be a member;
-   whether they would consider themselves a gardener or a carpenter,
-   and whether they are interested in helping organize events
-   or helping the membership grow, and which of the four most;
-   any other skills, as office work, accounting or budgeting,
-   community outreach, grant writing, city coordination or creative work;
-   and whether they already know any members. It helps match them with a sponsor
-   and a committee, and it is alright to say no to any of these.
-   They agree that attending the monthly meeting every second Monday night,
-   and scheduling time to open the garden, are requirements of membership,
-   and that personal events are generally not allowed,
-   and alcohol or late-night access never. Anyone unable to commit to meetings
-   and opening is always welcome as a Friend of the Garden,
-   helping during planting and work days posted on the calendar,
-   and signing up for the newsletter: membership means stewardship,
-   which comes with responsibilities, and we all depend on each other to
-   maintain our space.
+   member fills in the online version, which includes the membership application
+   - Goes by [P\&P § 9.4: The
+     membership application](../membership-application/page.md)
 3. Whoever is opening explains that to become a Sprout they fill out the
    membership application at least two weeks before the meeting
    - Goes by [P\&P § 9.1: Becoming a Sprout](../becoming-a-sprout/page.md)
