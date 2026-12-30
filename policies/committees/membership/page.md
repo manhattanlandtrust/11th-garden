@@ -14,6 +14,10 @@ full membership.
 - Keeps the membership list, the newsletter and the agenda items members send
 - Coordinates open hours, and lost keys and resignations
 
+## When it meets
+
+It meets on the third Tuesday of every month. Whoever is on it comes to its meetings.
+
 ## Chapters
 
 1. [Chapter 9: Joining the Garden](./joining-the-garden/page.md)

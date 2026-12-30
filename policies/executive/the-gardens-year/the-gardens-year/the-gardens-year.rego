@@ -63,73 +63,225 @@
 #         label: "Approving the annual budget"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["march"]}
+#         agenda:
+#           - id: "budget"
+#             title: "The annual budget"
+#             as: "motion"
+#             about: "finances.fairgarden.org/policies/budget"
+#             body: "membership"
+#             from: "position:treasurer"
+#             motion: "That the annual budget be adopted as presented."
 #       - id: "renewals"
 #         label: "Renewing memberships, and paying dues"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["march"]}
+#         agenda:
+#           - id: "renewals"
+#             title: "Renewing memberships, and paying dues"
+#             as: "discussion"
+#             about: "membership.fairgarden.org/policies/dues-payment"
+#             body: "membership"
 #       - id: "hydrant"
 #         label: "The hydrant permit"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["march"]}
+#         agenda:
+#           - id: "hydrant"
+#             title: "Applying for the hydrant permit"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "plant-order"
 #         label: "The plant order"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["march"]}
+#         agenda:
+#           - id: "plant-order"
+#             title: "The plant order"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "spring-approvals"
 #         label: "Approving the spring planting and spring projects,
 #           and cleaning the shed"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["april"]}
+#         agenda:
+#           - id: "spring-planting"
+#             title: "The spring planting"
+#             as: "motion"
+#             body: "membership"
+#           - id: "spring-projects"
+#             title: "The spring projects"
+#             as: "motion"
+#             body: "membership"
+#             from: "committee:special-projects"
+#           - id: "shed"
+#             title: "Cleaning the shed"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "spring-planting"
 #         label: "The spring planting"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["may"]}
+#         agenda:
+#           - id: "planting"
+#             title: "The spring planting"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "quarterly-reports"
 #         label: "The quarterly financial report"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["may", "august"]}
+#         agenda:
+#           - id: "report"
+#             title: "The quarterly financial report"
+#             as: "report"
+#             about: "finances.fairgarden.org/policies/reports"
+#             body: "membership"
+#             from: "position:treasurer"
 #       - id: "off-season-reports"
 #         label: "The quarterly financial report, in the off-season"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["november", "february"]}
 #         by: "the Executive Body"
+#         agenda:
+#           - id: "report"
+#             title: "The quarterly financial report"
+#             as: "report"
+#             body: "executive"
+#             from: "position:treasurer"
+#             for: "membership"
 #       - id: "summer"
 #         label: "Approving the summer projects"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["june"]}
+#         agenda:
+#           - id: "summer-projects"
+#             title: "The summer projects"
+#             as: "motion"
+#             body: "membership"
+#             from: "committee:special-projects"
 #       - id: "engagement"
 #         label: "The membership engagement report"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["july"]}
+#         agenda:
+#           - id: "engagement"
+#             title: "The membership engagement report"
+#             as: "report"
+#             body: "membership"
+#             from: "committee:membership"
 #       - id: "fall"
 #         label: "Approving the fall planting and fall projects,
 #           nominating the Executive Body, and confirming the potluck’s date"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["september"]}
+#         agenda:
+#           - id: "nominations"
+#             title: "Nominations for the Executive Body"
+#             as: "nominations"
+#             about: "meetings.fairgarden.org/policies/nominations"
+#             body: "membership"
+#           - id: "fall-planting"
+#             title: "The fall planting"
+#             as: "motion"
+#             body: "membership"
+#           - id: "fall-projects"
+#             title: "The fall projects"
+#             as: "motion"
+#             body: "membership"
+#             from: "committee:special-projects"
+#           - id: "potluck-date"
+#             title: "The date of the annual member potluck"
+#             as: "discussion"
+#             body: "membership"
+#             from: "committee:events"
 #       - id: "elections"
 #         label: "Electing the Executive Body, discussing next year’s budget,
 #           the annual barbecue and group photo"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["october"]}
+#         agenda:
+#           - id: "election"
+#             title: "The election of the Executive Body"
+#             as: "election"
+#             about: "meetings.fairgarden.org/policies/elections"
+#             body: "membership"
+#           - id: "next-budget"
+#             title: "Next year’s budget"
+#             as: "discussion"
+#             body: "membership"
+#             from: "position:treasurer"
+#           - id: "barbecue"
+#             title: "The annual barbecue"
+#             as: "discussion"
+#             body: "membership"
+#             from: "committee:events"
+#           - id: "photo"
+#             title: "The annual group photo"
+#             as: "discussion"
+#             body: "membership"
 #       - id: "winter-plants"
 #         label: "Bringing plants in, getting compost,
 #           and planning the holiday decorations"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["november"]}
+#         agenda:
+#           - id: "plants-in"
+#             title: "Bringing plants in before the first frost"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
+#           - id: "compost"
+#             title: "Getting compost for next season"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
+#           - id: "decorations"
+#             title: "Planning the holiday decorations"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "shed-roof"
 #         label: "Cleaning the shed roof and gutters,
 #           and dumping out the rain barrels"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["december"]}
+#         agenda:
+#           - id: "roof"
+#             title: "Cleaning the shed roof and gutters"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
+#           - id: "barrels"
+#             title: "Dumping out the rain barrels"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "leaves"
 #         label: "Raking the leaves out of all beds"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["january"]}
+#         agenda:
+#           - id: "leaves"
+#             title: "Raking the leaves out of all beds"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
 #       - id: "grapevines"
 #         label: "Trimming back the grapevines"
 #         type: "schedule"
 #         value: {every: 1, unit: "year", months: ["february"]}
-package handbook["11th.garden"].policies["the-gardens-year"]
+#         agenda:
+#           - id: "grapevines"
+#             title: "Trimming back the grapevines"
+#             as: "task"
+#             body: "membership"
+#             to: "committee:operations-and-maintenance"
+package handbook["11th.garden"].policies["the-gardens-year"] # regal ignore:file-length
 
 import rego.v1
 
@@ -367,4 +519,311 @@ responsibilities := {
 		"label": "the Executive Body",
 		"authority": "executive",
 	},
+}
+
+# What it puts before a meeting by itself:
+# see org.fairgarden.meetings.policies["recurring-business"].
+agenda := {
+	"title": "The garden’s year",
+	"lines": [
+		{
+			"routine": "budget",
+			"id": "budget",
+			"title": "The annual budget",
+			"as": "motion",
+			"body": "membership",
+			"from": "position:treasurer",
+			"about": "finances.fairgarden.org/policies/budget",
+			"motion": "That the annual budget be adopted as presented.",
+			"every": 1,
+			"unit": "year",
+			"months": ["march"],
+		},
+		{
+			"routine": "renewals",
+			"id": "renewals",
+			"title": "Renewing memberships, and paying dues",
+			"as": "discussion",
+			"body": "membership",
+			"about": "membership.fairgarden.org/policies/dues-payment",
+			"every": 1,
+			"unit": "year",
+			"months": ["march"],
+		},
+		{
+			"routine": "hydrant",
+			"id": "hydrant",
+			"title": "Applying for the hydrant permit",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["march"],
+			"to": "committee:operations-and-maintenance",
+			"standing": true,
+		},
+		{
+			"routine": "plant-order",
+			"id": "plant-order",
+			"title": "The plant order",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["march"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "spring-approvals",
+			"id": "spring-planting",
+			"title": "The spring planting",
+			"as": "motion",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["april"],
+		},
+		{
+			"routine": "spring-approvals",
+			"id": "spring-projects",
+			"title": "The spring projects",
+			"as": "motion",
+			"body": "membership",
+			"from": "committee:special-projects",
+			"every": 1,
+			"unit": "year",
+			"months": ["april"],
+		},
+		{
+			"routine": "spring-approvals",
+			"id": "shed",
+			"title": "Cleaning the shed",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["april"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "spring-planting",
+			"id": "planting",
+			"title": "The spring planting",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["may"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "quarterly-reports",
+			"id": "report",
+			"title": "The quarterly financial report",
+			"as": "report",
+			"body": "membership",
+			"from": "position:treasurer",
+			"about": "finances.fairgarden.org/policies/reports",
+			"every": 1,
+			"unit": "year",
+			"months": ["may", "august"],
+		},
+		{
+			"routine": "off-season-reports",
+			"id": "report",
+			"title": "The quarterly financial report",
+			"as": "report",
+			"body": "executive",
+			"from": "position:treasurer",
+			"for": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["november", "february"],
+		},
+		{
+			"routine": "summer",
+			"id": "summer-projects",
+			"title": "The summer projects",
+			"as": "motion",
+			"body": "membership",
+			"from": "committee:special-projects",
+			"every": 1,
+			"unit": "year",
+			"months": ["june"],
+		},
+		{
+			"routine": "engagement",
+			"id": "engagement",
+			"title": "The membership engagement report",
+			"as": "report",
+			"body": "membership",
+			"from": "committee:membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["july"],
+		},
+		{
+			"routine": "fall",
+			"id": "nominations",
+			"title": "Nominations for the Executive Body",
+			"as": "nominations",
+			"body": "membership",
+			"about": "meetings.fairgarden.org/policies/nominations",
+			"every": 1,
+			"unit": "year",
+			"months": ["september"],
+		},
+		{
+			"routine": "fall",
+			"id": "fall-planting",
+			"title": "The fall planting",
+			"as": "motion",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["september"],
+		},
+		{
+			"routine": "fall",
+			"id": "fall-projects",
+			"title": "The fall projects",
+			"as": "motion",
+			"body": "membership",
+			"from": "committee:special-projects",
+			"every": 1,
+			"unit": "year",
+			"months": ["september"],
+		},
+		{
+			"routine": "fall",
+			"id": "potluck-date",
+			"title": "The date of the annual member potluck",
+			"as": "discussion",
+			"body": "membership",
+			"from": "committee:events",
+			"every": 1,
+			"unit": "year",
+			"months": ["september"],
+		},
+		{
+			"routine": "elections",
+			"id": "election",
+			"title": "The election of the Executive Body",
+			"as": "election",
+			"body": "membership",
+			"about": "meetings.fairgarden.org/policies/elections",
+			"every": 1,
+			"unit": "year",
+			"months": ["october"],
+		},
+		{
+			"routine": "elections",
+			"id": "next-budget",
+			"title": "Next year’s budget",
+			"as": "discussion",
+			"body": "membership",
+			"from": "position:treasurer",
+			"every": 1,
+			"unit": "year",
+			"months": ["october"],
+		},
+		{
+			"routine": "elections",
+			"id": "barbecue",
+			"title": "The annual barbecue",
+			"as": "discussion",
+			"body": "membership",
+			"from": "committee:events",
+			"every": 1,
+			"unit": "year",
+			"months": ["october"],
+		},
+		{
+			"routine": "elections",
+			"id": "photo",
+			"title": "The annual group photo",
+			"as": "discussion",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["october"],
+		},
+		{
+			"routine": "winter-plants",
+			"id": "plants-in",
+			"title": "Bringing plants in before the first frost",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["november"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "winter-plants",
+			"id": "compost",
+			"title": "Getting compost for next season",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["november"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "winter-plants",
+			"id": "decorations",
+			"title": "Planning the holiday decorations",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["november"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "shed-roof",
+			"id": "roof",
+			"title": "Cleaning the shed roof and gutters",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["december"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "shed-roof",
+			"id": "barrels",
+			"title": "Dumping out the rain barrels",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["december"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "leaves",
+			"id": "leaves",
+			"title": "Raking the leaves out of all beds",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["january"],
+			"to": "committee:operations-and-maintenance",
+		},
+		{
+			"routine": "grapevines",
+			"id": "grapevines",
+			"title": "Trimming back the grapevines",
+			"as": "task",
+			"body": "membership",
+			"every": 1,
+			"unit": "year",
+			"months": ["february"],
+			"to": "committee:operations-and-maintenance",
+		},
+	],
 }

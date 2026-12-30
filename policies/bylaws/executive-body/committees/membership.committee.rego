@@ -14,6 +14,7 @@
 #           and the agenda items members send"
 #       - "Coordinates open hours, and lost keys and resignations"
 #     head: "membership-head"
+#     meets: {often: "monthly", week: "third", day: "tuesday"}
 #     setIn: "bylaws/executive-body/committees"
 package handbook["11th.garden"].committees.membership
 
@@ -30,6 +31,7 @@ name := record.name
 purpose := record.purpose
 handles := record.handles
 head := record.head
+meets := record.meets
 set_in := record.setIn
 
 # Worked out from it: never read back.

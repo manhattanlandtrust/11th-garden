@@ -41,6 +41,20 @@
 #         reading: "Open hours each month asks for two from April to October,
 #           and open hours each year for 25, as the Garden Rules say."
 #         policies: ["this-months-hours", "a-members-share"]
+#       - id: "who-approves-a-project"
+#         title: "Who approves a project"
+#         question: "Is a project approved by the Special Projects Committee,
+#           or by the members at a general meeting?"
+#         says: "Item 14 of the Garden Rules (Section 7.1)
+#           and Procedure 12.1 have Special Projects,
+#           or the appropriate committee, approve a project.
+#           The garden’s year (Policy 6.1) has approving the spring, summer,
+#           and fall projects at the general meetings of April, June,
+#           and September, and the budget (Policy 3.1) is spent on construction
+#           only on plans the members approve."
+#         reading: "A project needs the committee first.
+#           The committee then brings it before the members, who vote on it."
+#         policies: ["taking-on-a-project", "the-gardens-year", "the-budget"]
 package handbook["11th.garden"].inconsistencies
 
 import rego.v1

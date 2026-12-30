@@ -16,6 +16,11 @@
 #     subject: "A nominee"
 #     verb: "is"
 #     action: "elected to the Executive Body"
+#     terms:
+#       - id: "month"
+#         label: "The month of the election"
+#         type: "months"
+#         value: ["october"]
 #     facts:
 #       - id: "nominated"
 #         type: "yes-no"
@@ -82,8 +87,16 @@ import rego.v1
 #     - "secret-ballot"
 #     - "candidate-votes"
 #     - "votes-cast"
+#   terms:
+#     - "month"
 #   standard: "meetings.fairgarden.org/policies/elections"
-decision := {"allow": allow, "reasons": reasons, "missing": missing}
+decision := {"allow": allow, "reasons": reasons, "missing": missing, "terms": terms}
+
+# What it settles.
+terms := {
+	# The month of the election
+	"month": ["october"],
+}
 
 # What it was told, each fact only in a form it can use:
 # true or false for a yes or no, a number for a number or an amount,
