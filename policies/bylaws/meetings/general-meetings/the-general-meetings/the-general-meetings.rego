@@ -39,6 +39,18 @@
 #         type: "number"
 #         value: 2
 #         unit: "days"
+#       - id: "months"
+#         label: "In which months"
+#         type: "months"
+#         value:
+#           - "march"
+#           - "april"
+#           - "may"
+#           - "june"
+#           - "july"
+#           - "august"
+#           - "september"
+#           - "october"
 #     facts:
 #       - id: "in-season"
 #         type: "yes-no"
@@ -103,6 +115,7 @@ import rego.v1
 #     - "starts"
 #     - "ends"
 #     - "reminder-days"
+#     - "months"
 #   standard: "meetings.fairgarden.org/policies/regular-meetings"
 decision := {"allow": allow, "reasons": reasons, "missing": missing, "terms": terms}
 
@@ -118,6 +131,8 @@ terms := {
 	"ends": "19:30",
 	# How long before a meeting members are called
 	"reminder-days": 2,
+	# In which months
+	"months": ["march", "april", "may", "june", "july", "august", "september", "october"],
 }
 
 # What it was told, each fact only in a form it can use:

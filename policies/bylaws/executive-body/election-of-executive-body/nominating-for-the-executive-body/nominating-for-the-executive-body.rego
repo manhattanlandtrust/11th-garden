@@ -16,6 +16,11 @@
 #     topic: "officers"
 #     subject: "A nomination for the Executive Body"
 #     action: "stand"
+#     terms:
+#       - id: "month"
+#         label: "The month of the nominations"
+#         type: "months"
+#         value: ["september"]
 #     facts:
 #       - id: "at-the-nominating-meeting"
 #         type: "yes-no"
@@ -75,8 +80,16 @@ import rego.v1
 #     - "for-a-vacancy"
 #     - "seconded"
 #     - "candidate-may-serve"
+#   terms:
+#     - "month"
 #   standard: "meetings.fairgarden.org/policies/nominations"
-decision := {"allow": allow, "reasons": reasons, "missing": missing}
+decision := {"allow": allow, "reasons": reasons, "missing": missing, "terms": terms}
+
+# What it settles.
+terms := {
+	# The month of the nominations
+	"month": ["september"],
+}
 
 # What it was told, each fact only in a form it can use:
 # true or false for a yes or no, a number for a number or an amount,

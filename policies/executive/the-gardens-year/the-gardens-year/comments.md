@@ -104,3 +104,58 @@ through October, as the by-laws have it.
   no procedure yet
 - Raking the leaves out of all beds: no procedure yet
 - Trimming back the grapevines: no procedure yet
+
+### Brought before a meeting
+
+- The annual budget: every year in March, voted on by the members,
+  brought by the Treasurer
+- Renewing memberships, and paying dues: every year in March,
+  talked about by the members
+- Applying for the hydrant permit: every year in March,
+  work for the Operations and Maintenance Committee
+- The plant order: every year in March, work that the members can send to the
+  Operations and Maintenance Committee
+- The spring planting: every year in April, voted on by the members
+- The spring projects: every year in April, voted on by the members,
+  brought by the Special Projects Committee
+- Cleaning the shed: every year in April, work that the members can send to the
+  Operations and Maintenance Committee
+- The spring planting: every year in May, work that the members can send to the
+  Operations and Maintenance Committee
+- The quarterly financial report: every year in May and August,
+  a report to the members, brought by the Treasurer
+- The quarterly financial report: every year in February and November,
+  a report to the Executive Body, brought by the Treasurer, for the members,
+  who don’t meet then
+- The summer projects: every year in June, voted on by the members,
+  brought by the Special Projects Committee
+- The membership engagement report: every year in July, a report to the members,
+  brought by the Membership Committee
+- Nominations for the Executive Body: every year in September,
+  nominations by the members
+- The fall planting: every year in September, voted on by the members
+- The fall projects: every year in September, voted on by the members,
+  brought by the Special Projects Committee
+- The date of the annual member potluck: every year in September,
+  talked about by the members, brought by the Events Committee
+- The election of the Executive Body: every year in October,
+  an election by the members
+- Next year’s budget: every year in October, talked about by the members,
+  brought by the Treasurer
+- The annual barbecue: every year in October, talked about by the members,
+  brought by the Events Committee
+- The annual group photo: every year in October, talked about by the members
+- Bringing plants in before the first frost: every year in November,
+  work that the members can send to the Operations and Maintenance Committee
+- Getting compost for next season: every year in November,
+  work that the members can send to the Operations and Maintenance Committee
+- Planning the holiday decorations: every year in November,
+  work that the members can send to the Operations and Maintenance Committee
+- Cleaning the shed roof and gutters: every year in December,
+  work that the members can send to the Operations and Maintenance Committee
+- Dumping out the rain barrels: every year in December,
+  work that the members can send to the Operations and Maintenance Committee
+- Raking the leaves out of all beds: every year in January,
+  work that the members can send to the Operations and Maintenance Committee
+- Trimming back the grapevines: every year in February,
+  work that the members can send to the Operations and Maintenance Committee

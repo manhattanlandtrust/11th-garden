@@ -17,6 +17,11 @@
 #     subject: "A member’s dues"
 #     verb: "are"
 #     action: "collected as they should be"
+#     terms:
+#       - id: "month"
+#         label: "The month the dues are collected in"
+#         type: "months"
+#         value: ["march"]
 #     facts:
 #       - id: "in-collection-month"
 #         type: "yes-no"
@@ -54,8 +59,16 @@ import rego.v1
 #   facts:
 #     - "in-collection-month"
 #     - "arranged-otherwise"
+#   terms:
+#     - "month"
 #   standard: "membership.fairgarden.org/policies/dues-collection"
-decision := {"allow": allow, "reasons": reasons, "missing": missing}
+decision := {"allow": allow, "reasons": reasons, "missing": missing, "terms": terms}
+
+# What it settles.
+terms := {
+	# The month the dues are collected in
+	"month": ["march"],
+}
 
 # What it was told, each fact only in a form it can use:
 # true or false for a yes or no, a number for a number or an amount,
